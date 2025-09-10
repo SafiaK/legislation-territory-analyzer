@@ -1,0 +1,1405 @@
+[
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+        "eId": "part-1",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}chapter",
+                "eId": "part-1-chapter-1",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-1",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-2",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-3",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-4",
+                        "title": "Powers of entry",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-5",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-6",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-7",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-8",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-9",
+                        "title": "Power",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-10",
+                        "title": "Power of entry",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-10A",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-11",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-11A",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-11B",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-11C",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-12",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}chapter",
+                "eId": "part-1-chapter-2",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-13",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-14",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-14A",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-15",
+                        "title": "Measures to be taken by",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-16",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-16A",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-17",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-18",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}chapter",
+                "eId": "part-1-chapter-3",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-19",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-20",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-21",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-22",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-23",
+                        "title": "Powers of entry",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-24",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-25",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-26",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-27",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-28",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-29",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-30",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-31",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}chapter",
+                "eId": "part-1-chapter-4",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-32",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-33",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-34",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-35",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-36",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-37",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-38",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-39",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-40",
+                        "title": "Statement to be prepared by",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-41",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-42",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-43",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}chapter",
+                "eId": "part-1-chapter-5",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-44",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-44A",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-44B",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-44C",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-44D",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-44E",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-44F",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-45",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-46",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}chapter",
+                "eId": "part-1-chapter-6",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-47",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-48",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-49",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-50",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-51",
+                        "title": "Power of",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-52",
+                        "title": "Provision of inspection services by",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-53",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-54",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-55",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-56",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-57",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}chapter",
+                "eId": "part-1-chapter-7",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-58",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-59",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-60",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-61",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-62",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "section-63",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+        "eId": "part-2",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-64",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-65",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-66",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-67",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-68",
+                "title": "Proposals for establishment of federated school",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-69",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-70",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-71",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-72",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-73",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+        "eId": "part-3",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-74",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-75",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-76",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-77",
+                "title": "Membership",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-78",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-79",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-80",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-81",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-82",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-83",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-84",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-84A",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-84B",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-85",
+                "title": "Qualifying activities and eligible institutions in relation to",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-86",
+                "title": "Grants, loans and other payments by",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-87",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-88",
+                "title": "Grants to",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-89",
+                "title": "Power of",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-90",
+                "title": "Supplementary and ancillary functions of",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-91",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-92",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-93",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-94",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-95",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-96",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-97",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-98",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-99",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-100",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+        "eId": "part-4",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-101",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-102",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-103",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-104",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-105",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "unknown",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-106",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-107",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-108",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-109",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-110",
+                "title": "Supply of information: free school lunches",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-111",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-112",
+                "title": "Power to provide that function of determining eligibility remains with",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-113",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-114",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-115",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-116",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "unknown",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-117",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-118",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+        "eId": "part-5",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-119",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-120",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-121",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-122",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-123",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-124",
+                "title": "Power to make further supplementary and consequential provision",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-125",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-126",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-127",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "section-128",
+                "title": "Short title,",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Power to require",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Duty of",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Power to require",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Power of Assembly to set minimum schools budget for",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+        "eId": "unknown",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-1",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-2",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-3",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-4",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-5",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-6",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-7",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-7-part-1",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-7-part-2",
+                "title": "Untitled",
+                "children": [
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "unknown",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "unknown",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "unknown",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "unknown",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "unknown",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "unknown",
+                        "title": "Untitled",
+                        "children": []
+                    },
+                    {
+                        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                        "eId": "unknown",
+                        "title": "Untitled",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-8",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-9",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-10",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-10-part-1",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-10-part-2",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-10-part-3",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-10-part-4",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-11",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-11-part-1",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-11-part-2",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-11-part-3",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-11-part-4",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-11-part-5",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-12",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-13",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-14",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-15",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-16",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Power to require",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Duty of",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Power to require",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Power of Assembly to set minimum schools budget for",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-17",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}section",
+                "eId": "unknown",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-18",
+        "title": "Untitled",
+        "children": []
+    },
+    {
+        "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}hcontainer",
+        "eId": "schedule-19",
+        "title": "Untitled",
+        "children": [
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-19-part-1",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-19-part-2",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-19-part-3",
+                "title": "Untitled",
+                "children": []
+            },
+            {
+                "tag": "{http://docs.oasis-open.org/legaldocml/ns/akn/3.0}part",
+                "eId": "schedule-19-part-4",
+                "title": "Untitled",
+                "children": []
+            }
+        ]
+    }
+]

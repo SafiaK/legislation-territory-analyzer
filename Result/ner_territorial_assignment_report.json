@@ -1,0 +1,3238 @@
+{
+  "territorial_assignments": {
+    "sections": [
+      {
+        "id": "section-1",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-2",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-3",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-4",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-5",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)It is the duty of the Chief Inspector—(a)to inspect under this section every school in England to which this section applies, at such intervals as may be prescribed, and(b)when the inspection has b..."
+      },
+      {
+        "id": "section-6",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)If the appropriate authority for a school ... is notified by, or under arrangements made by, the Chief Inspector that the Chief Inspector is proposing to inspect the school under section 5, the app..."
+      },
+      {
+        "id": "section-7",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "In conducting an inspection of a school under section 5, the matters to which the Chief Inspector must have regard include any views expressed to him by any of the following persons—(a)the head teache..."
+      },
+      {
+        "id": "section-8",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 2,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)If requested to do so by the Secretary of State, the Chief Inspector must inspect and report on such school, or class of school, in England as is specified in the request.(2)The Chief Inspector may..."
+      },
+      {
+        "id": "section-9",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)If the Chief Inspector so elects in the case of any inspection under section . . . 8 of a school to which section 5 applies, that inspection is to be treated for the purposes of section 5(1) and of..."
+      },
+      {
+        "id": "section-10",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)When inspecting a school under section 5 or 8, the Chief Inspector has at all reasonable times—(a)a right of entry to the premises of the school,(b)a right of entry to any other premises on which, ..."
+      },
+      {
+        "id": "section-10A",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector may make a statement (an “interim statement”) about a school in England to which section 5 applies.(2)An interim statement is a statement—(a)that the Chief Inspector is of the o..."
+      },
+      {
+        "id": "section-11",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector may arrange for any report of an inspection carried out by him under any provision of this Chapter (whether the report is required by any such provision or is otherwise made in ..."
+      },
+      {
+        "id": "section-11A",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector may investigate a qualifying complaint if he thinks it is appropriate to do so—(a)for the purpose of determining whether it is or may be appropriate to have regard to the matter..."
+      },
+      {
+        "id": "section-11B",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section applies where a qualifying complaint is made to the Chief Inspector by a person who is a registered parent of a registered pupil at the school to which the complaint relates.(2)If the ..."
+      },
+      {
+        "id": "section-11C",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section applies where, for the purposes of an investigation of a qualifying complaint to which section 11B applies the Chief Inspector—(a)requests information as mentioned in subsection (2) or..."
+      },
+      {
+        "id": "section-12",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "In this Chapter—“the Chief Inspector” means Her Majesty's Chief Inspector of Education, Children's Services and Skills;“exempt school” has the meaning given in section 5(4B);“prescribed” means prescri..."
+      },
+      {
+        "id": "section-13",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)If, on completion of a section 5 inspection of a school, the Chief Inspector is of the opinion—(a)that special measures are required to be taken in relation to the school, or(b)that the school requ..."
+      },
+      {
+        "id": "section-14",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector must ensure that a copy of the report of any section 5 inspection of a maintained school is sent without delay to the appropriate authority for the school.(2)The Chief Inspector..."
+      },
+      {
+        "id": "section-14A",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector must ensure that a copy of any interim statement about a maintained school is sent without delay to the appropriate authority for the school.(2)The Chief Inspector must ensure t..."
+      },
+      {
+        "id": "section-15",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Subsection (2)applies where, in a report of a section 5 inspection of a maintained school, the Chief Inspector stated either—(a)that in his opinion special measures were required to be taken in rel..."
+      },
+      {
+        "id": "section-16",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector must ensure that a copy of the report of any section 5 inspection of a school other than a maintained school is sent without delay to the proprietor of the school.(2)In the case..."
+      },
+      {
+        "id": "section-16A",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector must ensure that a copy of any interim statement about a school other than a maintained school is sent without delay to the proprietor of the school.(2)In the case of a special ..."
+      },
+      {
+        "id": "section-17",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Subsection (1A) appliesWhere there is sent to the proprietor of a school other than a maintained school a report of a section 5 inspection in which the Chief Inspector states—(a)that he is of the o..."
+      },
+      {
+        "id": "section-18",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "In this Chapter—“the appropriate appointing authority”, in relation to a voluntary aided school, means—(a)the appropriate diocesan authority, if it is a Church of England school . . . or a Roman Catho..."
+      },
+      {
+        "id": "section-19",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 3,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Her Majesty may by Order in Council appoint a person to the office of Her Majesty's Chief Inspector of Education and Training in Wales or Prif Arolygydd Ei Mawrhydi dros Addysg a Hyfforddiant yng N..."
+      },
+      {
+        "id": "section-20",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 5,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector has the general duty of keeping the Assembly informed about—(a)the quality of the education provided by schools in Wales,(b)how far that education meets the needs of the range o..."
+      },
+      {
+        "id": "section-21",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector—(a)must make an annual report to the Assembly,(b)may make such other reports to the Assembly, with respect to matters which fall within the scope of his functions, as he conside..."
+      },
+      {
+        "id": "section-22",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Assembly may by regulations—(a)establish a panel for the purpose of providing advice to the Assembly on matters relating to the functions that are at any time exercisable by the Chief Inspector..."
+      },
+      {
+        "id": "section-23",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)For the purposes of the exercise of any function conferred by or under section 20, the Chief Inspector has at all reasonable times, in relation to any school in Wales—(a)a right of entry to the pre..."
+      },
+      {
+        "id": "section-24",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 3,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector may cause any school in Wales to be inspected by one or more of Her Majesty's Inspectors of Education and Training in Wales (in this section referred to as “Inspectors”).(2)Wher..."
+      },
+      {
+        "id": "section-25",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 2,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)No person may conduct an inspection of any school in Wales under section 28 unless—(a)he is a member of the Inspectorate, or(b)he is registered as an inspector in a register kept by the Chief Inspe..."
+      },
+      {
+        "id": "section-26",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)If the Chief Inspector is satisfied that any of the conditions mentioned in subsection (2) is satisfied with respect to an inspector registered in the register, he may remove the name of that inspe..."
+      },
+      {
+        "id": "section-27",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 2,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Any person who is aggrieved by—(a)the refusal of the Chief Inspector to renew his registration under section 25,(b)the imposition or variation of any condition subject to which he is registered und..."
+      },
+      {
+        "id": "section-28",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)It is the duty of the Chief Inspector to secure that every school in Wales to which this section applies is inspected under this section, at such intervals as may be prescribed, by an inspector reg..."
+      },
+      {
+        "id": "section-29",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Chief Inspector may, in the case of—(a)any report by a member of the Inspectorate of an inspection carried out by him under any provision of this Chapter (whether the report is required by any ..."
+      },
+      {
+        "id": "section-30",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Any sums received by the Chief Inspector under—(a)section 25(3)(b), or(b)paragraph 4(3) or 5(2) of Schedule 4,must be paid into the Consolidated Fund.(2)Subsection (1) has effect subject to paragra..."
+      },
+      {
+        "id": "section-31",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 3,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)In this Chapter—“the Chief Inspector” means Her Majesty's Chief Inspector of Education and Training in Wales; “ maintained school ” means a community, foundation or voluntary school, a community ....."
+      },
+      {
+        "id": "section-32",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)If the Chief Inspector so elects in the case of any inspection of a school by a member of the Inspectorate under section 20(2)(b) or 24(1), that inspection is to be treated for the purposes of the ..."
+      },
+      {
+        "id": "section-33",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Where a section 28 inspection by a registered inspector or a member of the Inspectorate has been completed, the inspector must make in writing a report of the inspection and a summary of the report."
+      },
+      {
+        "id": "section-34",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Where a section 28 inspection was conducted by a registered inspector and he is of the opinion—(a)that special measures are required to be taken in relation to the school, or(b)that the school requ..."
+      },
+      {
+        "id": "section-35",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Where on the completion of any inspection of a school under section 20(2)(b) or 24(1) by a member of the Inspectorate, that person is of the opinion that special measures are required to be taken i..."
+      },
+      {
+        "id": "section-36",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The carrying out of a section 28 inspection must be completed by the time allowed under subsection (2), and the making of the report required by section 33 must be completed within the period allow..."
+      },
+      {
+        "id": "section-37",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Subsection (2) applies in relation to a maintained school where—(a)following an inspection of the school under Chapter 3 by a member of the Inspectorate, that member has informed the Chief Inspecto..."
+      },
+      {
+        "id": "section-38",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)In the case of a report of a section 28 inspection of a maintained school, the person making the report must without delay send a copy of the report together with a summary of it to the appropriate..."
+      },
+      {
+        "id": "section-39",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Where there is sent to the appropriate authority for a maintained school either—(a)a report of a section 28 inspection of the school, or(b)a report of an inspection of the school by a member of the..."
+      },
+      {
+        "id": "section-40",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section applies in circumstances where—(a)in a report of an inspection of a maintained school the governing body of which have a delegated budget, the person who made the report stated that in..."
+      },
+      {
+        "id": "section-41",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)In the case of a report of a section 28 inspection of a school other than a maintained school, the person making the report must without delay—(a)send a copy of the report together with the summary..."
+      },
+      {
+        "id": "section-42",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Where there is sent to the proprietor of a school other than a maintained school—(a)a report of a section 28 inspection of the school, or(b)a report of an inspection of the school made by a member ..."
+      },
+      {
+        "id": "section-43",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 2,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "In this Chapter—“the appropriate appointing authority”, in relation to a voluntary aided school, means—(a)the appropriate diocesan authority, if it is a Church in Wales school, a Church of England sch..."
+      },
+      {
+        "id": "section-44",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)For the purposes of this Part, special measures are required to be taken in relation to a school if—(a)the school is failing to give its pupils an acceptable standard of education, and(b)the person..."
+      },
+      {
+        "id": "section-44A",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Sections 44B to 44D apply to a maintained school in Wales which—(a)provides full-time education suitable to the requirements of pupils over compulsory school age, and(b)provides full-time education..."
+      },
+      {
+        "id": "section-44B",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Where a person inspecting a school under Chapter 3 is of the opinion that the school requires significant improvement in relation to its sixth form, the provisions specified in subsection (2) apply..."
+      },
+      {
+        "id": "section-44C",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section applies if in the course of an area inspection under section 83 of the Learning and Skills Act 2000 the Chief Inspector forms the opinion that a school requires significant improvement..."
+      },
+      {
+        "id": "section-44D",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section applies to a report of an inspection under Chapter 3 which—(a)states an opinion that a school requires significant improvement in relation to its sixth form, and(b)is made by a member ..."
+      },
+      {
+        "id": "section-44E",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section applies if in the course of an area inspection under section 83 of the Learning and Skills Act 2000 the Chief Inspector forms the opinion that—(a)special measures are required to be ta..."
+      },
+      {
+        "id": "section-44F",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "In sections 44A to 44E—“the appropriate authority”, in relation to a maintained school, means the school's governing body or, if the school does not have a delegated budget, the local authority;“the C..."
+      },
+      {
+        "id": "section-45",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-46",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-47",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England, Wales",
+        "ner_details": {
+          "entities_found": 2,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)In this Part “denominational education”, in relation to a school in England, means religious education which—(a)is required by section 80(1)(a) or 101(1)(a) of the Education Act 2002 (c. 32) to be ..."
+      },
+      {
+        "id": "section-48",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)It is the duty of the governing body of any voluntary or foundation school in England which has been designated under section 69(3) of the School Standards and Framework Act 1998 by the Secretary o..."
+      },
+      {
+        "id": "section-49",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)An inspection under section 48 must be carried out within such period as may be prescribed.(2)When the inspection has been completed, the person conducting the inspection must, before the end of th..."
+      },
+      {
+        "id": "section-50",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)It is the duty of the governing body of any voluntary or foundation school in Wales which has been designated under section 69(3) of the School Standards and Framework Act 1998 by the Assembly as h..."
+      },
+      {
+        "id": "section-51",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Where—(a)for the purpose of enabling them to exercise any education function of theirs, a local authority require information about any matter in connection with a school which is maintained by the..."
+      },
+      {
+        "id": "section-52",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 6,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Any local authority in Wales may provide a school inspection service for schools within their area.(2)In this section “school inspection service”, in relation to any local authority in Wales, means..."
+      },
+      {
+        "id": "section-53",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Schedule 7 contains amendments relating to the inspection of child minding, day care for children and nursery education."
+      },
+      {
+        "id": "section-54",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Schedule 8 contains amendments relating to the inspection of independent schools."
+      },
+      {
+        "id": "section-55",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 5,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section applies to relevant services provided in Wales in pursuance of arrangements made or directions given by the Assembly under section 10 of the Employment and Training Act 1973 (c. 50).(2..."
+      },
+      {
+        "id": "section-56",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 2,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section applies if a person (“a relevant provider”) who provides a relevant service to which section 55 applies also provides in Wales education, training or an advisory service—(a)in pursuanc..."
+      },
+      {
+        "id": "section-57",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section applies to any inspection under section 55 or 56.(2)The inspection must be conducted by one or more of the following—(a)any of Her Majesty's Inspectors of Education and Training in Wal..."
+      },
+      {
+        "id": "section-58",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "A person authorised by any provision of this Part to inspect records or other documents—(a)is entitled at any reasonable time to have access to, and inspect and check the operation of, any computer an..."
+      },
+      {
+        "id": "section-59",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England, Wales",
+        "ner_details": {
+          "entities_found": 4,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)For the purposes of this section “the inspection enactments” are—(a)this Part,(b)Part 2 of the Children and Families (Wales) Measure 2010 (child minding and day care for children),(c)section 122 of..."
+      },
+      {
+        "id": "section-60",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "The School Inspections Act 1996 (c. 57) (which is superseded by the provisions of this Part) shall cease to have effect."
+      },
+      {
+        "id": "section-61",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Schedule 9 contains further amendments related to the provisions of this Part."
+      },
+      {
+        "id": "section-62",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England, Wales",
+        "ner_details": {
+          "entities_found": 6,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "England),(b)a Welsh",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales).(5)In",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Assembly may by order—(a)make provision in relation to Wales corresponding to—(i)that made in relation to England by any English inspection provision, or(ii)that which could be made in relation..."
+      },
+      {
+        "id": "section-63",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)In this Part—“Church of England school”, “Church in Wales school”, “Roman Catholic Church school” and “appropriate diocesan authority”, in each case, have the meaning given by section 142 of the Sc..."
+      },
+      {
+        "id": "section-64",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-65",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-66",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-67",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-68",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-69",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-70",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-71",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-72",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Schedule 12 contains further amendments relating to proposals for the establishment, alteration or discontinuance of schools."
+      },
+      {
+        "id": "section-73",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-74",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-75",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-76",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-77",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-78",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-79",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-80",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-81",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-82",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-83",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-84",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-84A",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 3,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "In carrying out their duties under sections 10 and 11 of the Education Act 1996, the Welsh Ministers must in particular make such arrangements as they consider expedient for securing that sufficient f..."
+      },
+      {
+        "id": "section-84B",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Welsh Ministers may promote careers in the school workforce in Wales.(2)The Welsh Ministers may exercise the power conferred by subsection (1) jointly with the Secretary of State or any other p..."
+      },
+      {
+        "id": "section-85",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-86",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-87",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-88",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-89",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-90",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-91",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-92",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Secretary of State ... and any other relevant funding body may exercise any of their functions jointly.(2)In subsection (1) “other relevant funding body” means ... the Office for Students ... ...."
+      },
+      {
+        "id": "section-93",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Secretary of State ... may arrange for the promotion or the carrying out by any person of studies designed to improve economy, efficiency and effectiveness in the management or operations of a ..."
+      },
+      {
+        "id": "section-94",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .(2). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .(3)The persons and bodies mentioned in subsection (4) must—(a)give t..."
+      },
+      {
+        "id": "section-95",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The governing body of a maintained school may—(a)provide courses of initial or further training for school teachers,(b)provide courses of training for other members of the school workforce, or(c)jo..."
+      },
+      {
+        "id": "section-96",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [],
+          "invalid_entities": [
+            {
+              "entity": "include—(a)any",
+              "label": "GPE"
+            }
+          ]
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)References in this Part to training, in relation to teachers or other members of the school workforce (including references to the provision of training “for” teachers or other members of the schoo..."
+      },
+      {
+        "id": "section-97",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-98",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Schedule 14 contains amendments related to the preceding provisions of this Part."
+      },
+      {
+        "id": "section-99",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-100",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)In this Part—...“the Chief Inspector for England” means Her Majesty's Chief Inspector of Education, Children's Services and Skills;...............“maintained school” means—(a)a community, foundatio..."
+      },
+      {
+        "id": "section-101",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Schedule 16 contains amendments relating to the funding by local authorities of schools maintained by them."
+      },
+      {
+        "id": "section-102",
+        "territories": [
+          "England"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Secretary of State may by regulations require local authorities in England to set annual targets in respect of the educational performance—(a)of pupils at schools maintained by them, and(b)of a..."
+      },
+      {
+        "id": "section-103",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England, Wales",
+        "ner_details": {
+          "entities_found": 3,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)In section 30 of the 2002 Act (governors' report and other information)—(a)in subsections (1) and (2)(a), after “maintained school” insert “ in Wales ”,(b)in subsections (3) and (4), after “maintai..."
+      },
+      {
+        "id": "section-104",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-105",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "After section 28 of the 2002 Act insert—28APower of governing body to provide higher education(1)Subject to subsection (2), the governing body of a maintained school shall have power to arrange the pr..."
+      },
+      {
+        "id": "section-106",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+      },
+      {
+        "id": "section-107",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Schedule 17 contains amendments of Schedule 22 to the School Standards and Framework Act 1998 (which makes provision as to the disposal of land held for the purposes of foundation, voluntary or founda..."
+      },
+      {
+        "id": "section-108",
+        "territories": [
+          "Scotland",
+          "Northern Ireland"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Scotland, Northern Ireland",
+        "ner_details": {
+          "entities_found": 6,
+          "valid_territories": [
+            {
+              "entity": "Northern Ireland",
+              "territory": "Northern Ireland",
+              "label": "GPE"
+            },
+            {
+              "entity": "Northern Ireland",
+              "territory": "Northern Ireland",
+              "label": "GPE"
+            },
+            {
+              "entity": "Northern Ireland",
+              "territory": "Northern Ireland",
+              "label": "GPE"
+            },
+            {
+              "entity": "Northern Ireland",
+              "territory": "Northern Ireland",
+              "label": "GPE"
+            },
+            {
+              "entity": "Northern Ireland",
+              "territory": "Northern Ireland",
+              "label": "GPE"
+            },
+            {
+              "entity": "Scotland",
+              "territory": "Scotland",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This subsection applies to information which—(a)is held for the purposes of functions relating to tax or tax credits—(i)by the Commissioners of Inland Revenue, or(ii)by a person providing services ..."
+      },
+      {
+        "id": "section-109",
+        "territories": [
+          "England",
+          "Scotland",
+          "Northern Ireland",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England, Scotland, Northern Ireland, Wales",
+        "ner_details": {
+          "entities_found": 5,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Scotland",
+              "territory": "Scotland",
+              "label": "GPE"
+            },
+            {
+              "entity": "Northern Ireland",
+              "territory": "Northern Ireland",
+              "label": "GPE"
+            },
+            {
+              "entity": "Northern Ireland",
+              "territory": "Northern Ireland",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)A person (“X”) who discloses information which he has received by virtue of subsection (2) or (4) of section 108 and which relates to a particular person commits an offence unless the information i..."
+      },
+      {
+        "id": "section-110",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This subsection applies to information held for the purposes of functions relating to tax credits—(a)by the Commissioners of Inland Revenue, or(b)by a person providing services to them, in connecti..."
+      },
+      {
+        "id": "section-111",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)A person (“X”) who discloses information which he has received by virtue of any of subsections (3) to (5) of section 110 and which relates to a particular person commits an offence unless the infor..."
+      },
+      {
+        "id": "section-112",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "In section 512A of the Education Act 1996 (c. 56) (transfer of functions under section 512 of that Act to governing bodies), in subsection (4), for paragraph (b) substitute—(b)if the duty corresponds ..."
+      },
+      {
+        "id": "section-113",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Subsections (2) and (3) apply for the purposes of section 114.(2)“Qualifying worker” means any person who—(a)is employed at, or otherwise engaged to work at, a school,(b)does not fall within paragr..."
+      },
+      {
+        "id": "section-114",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England, Wales",
+        "ner_details": {
+          "entities_found": 3,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Regulations may authorise or require—(a)the proprietor of a school,(b)a local authority,(c)any prescribed person,to supply to the relevant person (as defined by subsection (2)) prescribed informati..."
+      },
+      {
+        "id": "section-115",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "In section 29 of the 2002 Act (additional functions of governing body), in subsection (3) (power to require pupils to attend at other places for purpose of education) for “pupils in attendance at the ..."
+      },
+      {
+        "id": "section-116",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [],
+          "invalid_entities": [
+            {
+              "entity": "Academy,(iv)a",
+              "label": "LOC"
+            }
+          ]
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "After section 444 of the Education Act 1996 insert—444ZAApplication of section 444 to alternative educational provision(1)Where, in the case of a child of compulsory school age who is not a registered..."
+      },
+      {
+        "id": "section-117",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Schedule 18 contains further amendments related to the provisions of this Part."
+      },
+      {
+        "id": "section-118",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "In this Part “the 2002 Act” means the Education Act 2002 (c. 32)."
+      },
+      {
+        "id": "section-119",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Any function conferred on the Secretary of State by the amendments made by the provisions mentioned in subsection (2), so far as exercisable in relation to Wales, is to be taken to have been transf..."
+      },
+      {
+        "id": "section-120",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Any power to make an order or regulations conferred by this Act on the Secretary of State or the Assembly is exercisable by statutory instrument.(2)Any power of the Secretary of State or the Assemb..."
+      },
+      {
+        "id": "section-121",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Any statutory instrument containing regulations or an order made by the Secretary of State under any provision of this Act is subject to annulment in pursuance of a resolution of either House of Pa..."
+      },
+      {
+        "id": "section-122",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)In this Act “the Assembly” means the National Assembly for Wales.(2)Subject to subsection (4), the Education Act 1996 (c. 56) and the provisions of this Act specified in subsection (3) are to be re..."
+      },
+      {
+        "id": "section-123",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "Schedule 19 contains repeals."
+      },
+      {
+        "id": "section-124",
+        "territories": [
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: Wales",
+        "ner_details": {
+          "entities_found": 1,
+          "valid_territories": [
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The Secretary of State may at any time by regulations make—(a)such supplementary, incidental or consequential provision, or(b)such transitional, transitory or saving provision,as he considers neces..."
+      },
+      {
+        "id": "section-125",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)The following provisions of this Act come into force on the day on which this Act is passed—(a)in Part 1, sections 62 and 63;(b)in Part 3—section 75(5),section 78(3),sections 96 and 97,section 100,..."
+      },
+      {
+        "id": "section-126",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England, Wales",
+        "ner_details": {
+          "entities_found": 6,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This section has effect for determining who is the appropriate authority for the purposes of section 125(4).(2)In relation to Part 1, the appropriate authority is—(a)the Secretary of State, for the..."
+      },
+      {
+        "id": "section-127",
+        "territories": [
+          "England",
+          "Scotland",
+          "Northern Ireland",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "NER found valid UK territories: England, Scotland, Northern Ireland, Wales",
+        "ner_details": {
+          "entities_found": 4,
+          "valid_territories": [
+            {
+              "entity": "England",
+              "territory": "England",
+              "label": "GPE"
+            },
+            {
+              "entity": "Wales",
+              "territory": "Wales",
+              "label": "GPE"
+            },
+            {
+              "entity": "Scotland",
+              "territory": "Scotland",
+              "label": "GPE"
+            },
+            {
+              "entity": "Northern Ireland",
+              "territory": "Northern Ireland",
+              "label": "GPE"
+            }
+          ],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)Subject to subsections (2) and (3), this Act extends to England and Wales only.(2)The following provisions extend also to Scotland and Northern Ireland—sections 108 and 109 (supply of information: ..."
+      },
+      {
+        "id": "section-128",
+        "territories": [
+          "England",
+          "Wales"
+        ],
+        "source": "ner_analysis",
+        "reasoning": "No valid UK territories found in NER analysis. Using original territories: England, Wales",
+        "ner_details": {
+          "entities_found": 0,
+          "valid_territories": [],
+          "invalid_entities": []
+        },
+        "original_territories": [
+          "England",
+          "Wales"
+        ],
+        "content_preview": "(1)This Act may be cited as the Education Act 2005.(2)This Act shall be included in the list of Education Acts set out in section 578 of the Education Act 1996 (c. 56)."
+      }
+    ],
+    "statistics": {
+      "total_sections": 142,
+      "ner_territories_found": 0,
+      "original_territories_used": 0,
+      "no_territories_found": 0
+    },
+    "ner_analysis_summary": {
+      "total_entities_found": 100,
+      "valid_territories_found": 98,
+      "invalid_entities_found": 2
+    }
+  },
+  "summary": {
+    "total_sections_processed": 142,
+    "ner_territories_found": 0,
+    "original_territories_used": 0,
+    "ner_analysis_summary": {
+      "total_entities_found": 100,
+      "valid_territories_found": 98,
+      "invalid_entities_found": 2
+    }
+  }
+}
